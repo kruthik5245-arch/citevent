@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entry form — Mysuru Palace Rally 2027</title>
+<meta name="description" content="Register a car and crew for the Mysuru Palace Rally 2027 at Mysore Palace Grounds, Mysuru. Driver, co-driver, vehicle and safety details in one short form.">
+<meta name="theme-color" content="#07090c">
+<link rel="stylesheet" href="assets/css/rally.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0e12'/%3E%3Cpath d='M8 25V7' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M10 8h14v10H10z' fill='%23fff'/%3E%3Cpath d='M10 8h3.5v3.4H10zm7 0h3.5v3.4H17zm-3.5 3.4H17v3.3h-3.5zm7 0H24v3.3h-3.5zM10 14.8h3.5v3.2H10zm7 0h3.5v3.2H17z' fill='%230b0e12'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="chequer" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="rally-brand" href="#main">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+          <path d="M7 27V6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M9 7h15v11H9z" fill="#fff"/>
+          <path d="M9 7h3.8v3.7H9zm7.5 0H20v3.7h-3.5zM12.8 10.7h3.7V14h-3.7zm7.2 0h3.5V14H20zM9 14h3.8v4H9zm7.5 0H20v4h-3.5z" fill="#0b0e12"/>
+        </svg>
+      </span>
+      <span class="brand-copy">
+        <strong>Mysuru Palace Rally</strong>
+        <span>Palace Grounds &middot; Mysuru</span>
+      </span>
+    </a>
+    <div class="header-meta">
+      <span class="flag-chip">KRC Round 3 &middot; 2027</span>
+      <a class="btn btn--ghost" href="#entry-form">Entry form</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <noscript>
+    <div class="wrap">
+      <p class="noscript-note">This form needs JavaScript for validation and the confirmation screen.
+        Please enable it, or call rally control on 0821 240 0000 to enter by phone.</p>
+    </div>
+  </noscript>
+
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Karnataka Rally Championship &middot; Round 3</p>
+      <h1 id="hero-title">Mysuru Palace Rally 2027</h1>
+      <p class="hero-lede">
+        One lap of the palace circuit, three stages across the Chamundi foothills,
+        and a start list that begins at sunrise. Register your car and crew below.
+      </p>
+      <ul class="hero-facts">
+        <li>
+          <span class="fact-label">Rally day</span>
+          <span class="fact-value">Sunday, 17 January 2027</span>
+        </li>
+        <li>
+          <span class="fact-label">Venue</span>
+          <span class="fact-value">Mysore Palace Grounds, Mysuru</span>
+        </li>
+        <li>
+          <span class="fact-label">Entries close</span>
+          <span class="fact-value">10 January 2027, 6:00 PM</span>
+        </li>
+        <li>
+          <span class="fact-label">Entry fee</span>
+          <span class="fact-value">&#8377;4,500 per crew</span>
+        </li>
+      </ul>
+      <ul class="hero-tags">
+        <li class="tag tag--hot">TSD regularity</li>
+        <li class="tag">Rally sprint</li>
+        <li class="tag">Autocross</li>
+        <li class="tag">Vintage &amp; classic</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="confirmation" id="confirmation" aria-labelledby="confirm-title" hidden>
+    <div class="wrap">
+      <div class="confirm-card">
+        <div class="confirm-head">
+          <div class="confirm-check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 12.5l5.5 5.5L20 6.5"/>
+            </svg>
+          </div>
+          <p class="eyebrow eyebrow--center">Entry received</p>
+          <h2 id="confirm-title" tabindex="-1">Your entry is submitted</h2>
+          <p id="confirm-lede">Keep the reference below — the organizers will be in touch shortly.</p>
+        </div>
+        <div class="confirm-body">
+          <div class="ticket">
+            <div>
+              <span class="ticket-label">Entry reference</span>
+              <span class="ticket-id" id="confirm-ref">MPR-27-0000</span>
+            </div>
+            <span class="status-chip">Awaiting organizer confirmation</span>
+          </div>
+
+          <ul class="confirm-list" id="confirm-list"></ul>
+
+          <div class="notice notice--ok">
+            <h3>What happens next</h3>
+            <div id="confirm-next"></div>
+          </div>
+
+          <h3>Bring to scrutineering</h3>
+          <ul class="doc-list">
+            <li>A valid driving licence for both driver and co-driver</li>
+            <li>The car&rsquo;s registration certificate (RC)</li>
+            <li>Current insurance certificate and pollution-under-control certificate</li>
+            <li>Helmets for both crew, plus the car&rsquo;s fire extinguisher and first-aid kit</li>
+          </ul>
+
+          <div class="confirm-actions">
+            <button type="button" class="btn btn--primary" id="print-confirm">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/>
+              </svg>
+              Print confirmation
+            </button>
+            <button type="button" class="btn btn--secondary" id="another-entry">Submit another entry</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap layout" id="layout">
+    <form id="entry-form" class="entry-card" novalidate>
+      <div class="card-head">
+        <p class="eyebrow">Entry form</p>
+        <h2>Rally entry details</h2>
+        <p>Fields marked <span class="req" aria-hidden="true">*</span> are required. The form takes about four minutes.</p>
+      </div>
+
+      <div id="form-errors" tabindex="-1"></div>
+
+      <!-- 1. Driver -->
+      <section class="form-section" aria-labelledby="sec-driver">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">01</span>
+          <div>
+            <h2 id="sec-driver">Driver</h2>
+            <p>The person at the wheel. We use these details for the start list and for calls on rally day.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="f-driverName">Driver&rsquo;s full name<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+          <input class="control" type="text" id="f-driverName" name="driverName" autocomplete="name" maxlength="70" required aria-required="true"
+            placeholder="As printed on your driving licence" aria-describedby="hint-driverName err-driverName">
+          <p class="field-hint" id="hint-driverName">Exactly as it appears on your licence — it is checked at scrutineering.</p>
+          <p class="field-error" id="err-driverName" role="alert"></p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label class="field-label" for="f-driverAge">Age<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+            <input class="control" type="number" id="f-driverAge" name="driverAge" min="18" max="90" step="1" inputmode="numeric" required aria-required="true"
+              placeholder="28" aria-describedby="hint-driverAge err-driverAge">
+            <p class="field-hint" id="hint-driverAge">Drivers must be 18 or older.</p>
+            <p class="field-error" id="err-driverAge" role="alert"></p>
+          </div>
+          <div class="field">
+            <label class="field-label" for="f-driverPhone">Phone number<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+            <input class="control" type="tel" id="f-driverPhone" name="driverPhone" autocomplete="tel-national" inputmode="tel" maxlength="16" required aria-required="true"
+              placeholder="98765 43210" aria-describedby="hint-driverPhone err-driverPhone">
+            <p class="field-hint" id="hint-driverPhone">Ten digits, reachable on rally day.</p>
+            <p class="field-error" id="err-driverPhone" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="f-driverEmail">Email address<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+          <input class="control" type="email" id="f-driverEmail" name="driverEmail" autocomplete="email" maxlength="90" required aria-required="true"
+            placeholder="name@example.com" aria-describedby="hint-driverEmail err-driverEmail">
+          <p class="field-hint" id="hint-driverEmail">Your confirmation, scrutineering slot and start list go here.</p>
+          <p class="field-error" id="err-driverEmail" role="alert"></p>
+        </div>
+      </section>
+
+      <!-- 2. Co-driver -->
+      <section class="form-section" aria-labelledby="sec-codriver">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">02</span>
+          <div>
+            <h2 id="sec-codriver">Co-driver</h2>
+            <p>Your navigator. Both crew members must be named before the start list is published.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="f-coDriverName">Co-driver&rsquo;s full name<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+          <input class="control" type="text" id="f-coDriverName" name="coDriverName" maxlength="70" required aria-required="true"
+            placeholder="As printed on their driving licence" aria-describedby="hint-coDriverName err-coDriverName">
+          <p class="field-hint" id="hint-coDriverName">If your navigator is not final yet, enter a placeholder name and email us the change.</p>
+          <p class="field-error" id="err-coDriverName" role="alert"></p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label class="field-label" for="f-coDriverPhone">Co-driver&rsquo;s phone<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+            <input class="control" type="tel" id="f-coDriverPhone" name="coDriverPhone" inputmode="tel" maxlength="16" required aria-required="true"
+              placeholder="98765 43211" aria-describedby="err-coDriverPhone">
+            <p class="field-error" id="err-coDriverPhone" role="alert"></p>
+          </div>
+          <div class="field">
+            <label class="field-label" for="f-coDriverEmail">Co-driver&rsquo;s email <span class="muted-note">(optional)</span></label>
+            <input class="control" type="email" id="f-coDriverEmail" name="coDriverEmail" maxlength="90"
+              placeholder="navigator@example.com" aria-describedby="hint-coDriverEmail err-coDriverEmail">
+            <p class="field-hint" id="hint-coDriverEmail">Leave blank if they do not use email.</p>
+            <p class="field-error" id="err-coDriverEmail" role="alert"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Vehicle -->
+      <section class="form-section" aria-labelledby="sec-car">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">03</span>
+          <div>
+            <h2 id="sec-car">The car</h2>
+            <p>Details are matched against the RC and insurance at scrutineering.</p>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label class="field-label" for="f-carMake">Make<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+            <input class="control" type="text" id="f-carMake" name="carMake" maxlength="40" required aria-required="true"
+              placeholder="Maruti Suzuki" aria-describedby="err-carMake">
+            <p class="field-error" id="err-carMake" role="alert"></p>
+          </div>
+          <div class="field">
+            <label class="field-label" for="f-carModel">Model<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+            <input class="control" type="text" id="f-carModel" name="carModel" maxlength="40" required aria-required="true"
+              placeholder="Swift VXi" aria-describedby="err-carModel">
+            <p class="field-error" id="err-carModel" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label class="field-label" for="f-carReg">Registration number<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+            <input class="control control--plate" type="text" id="f-carReg" name="carReg" maxlength="14" required aria-required="true"
+              placeholder="KA 09 AB 1234" aria-describedby="hint-carReg err-carReg">
+            <p class="field-hint" id="hint-carReg">Include the state code, as printed on the number plate.</p>
+            <p class="field-error" id="err-carReg" role="alert"></p>
+          </div>
+          <div class="field">
+            <label class="field-label" for="f-carYear">Year of manufacture<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+            <input class="control" type="number" id="f-carYear" name="carYear" min="1950" max="2027" step="1" inputmode="numeric" required aria-required="true"
+              placeholder="2019" aria-describedby="hint-carYear err-carYear">
+            <p class="field-hint" id="hint-carYear">As recorded on the RC.</p>
+            <p class="field-error" id="err-carYear" role="alert"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Category -->
+      <section class="form-section" aria-labelledby="sec-category">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">04</span>
+          <div>
+            <h2 id="sec-category">Category and class</h2>
+            <p>Pick the event you are entering and the engine-capacity class your car runs in.</p>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label class="field-label" for="f-category">Rally category<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+            <select class="control" id="f-category" name="category" required aria-required="true"
+              aria-describedby="hint-category err-category">
+              <option value="">Select a category</option>
+              <option value="TSD Regularity &mdash; Pro">TSD Regularity &mdash; Pro</option>
+              <option value="TSD Regularity &mdash; Amateur">TSD Regularity &mdash; Amateur</option>
+              <option value="Rally Sprint &mdash; 2WD">Rally Sprint &mdash; 2WD</option>
+              <option value="Rally Sprint &mdash; 4WD">Rally Sprint &mdash; 4WD</option>
+              <option value="Autocross &mdash; Open">Autocross &mdash; Open</option>
+              <option value="Vintage &amp; Classic &mdash; Display Run">Vintage &amp; Classic &mdash; Display Run</option>
+            </select>
+            <p class="field-hint" id="hint-category">Choose the category you want to be seeded in.</p>
+            <p class="field-error" id="err-category" role="alert"></p>
+          </div>
+          <div class="field">
+            <label class="field-label" for="f-vehicleClass">Vehicle class<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+            <select class="control" id="f-vehicleClass" name="vehicleClass" required aria-required="true"
+              aria-describedby="hint-vehicleClass err-vehicleClass">
+              <option value="">Select a class</option>
+              <option value="Class A &mdash; up to 1000 cc">Class A &mdash; up to 1000 cc</option>
+              <option value="Class B &mdash; 1001 to 1400 cc">Class B &mdash; 1001 to 1400 cc</option>
+              <option value="Class C &mdash; 1401 to 1600 cc">Class C &mdash; 1401 to 1600 cc</option>
+              <option value="Class D &mdash; 1601 to 2000 cc">Class D &mdash; 1601 to 2000 cc</option>
+              <option value="Class E &mdash; above 2000 cc">Class E &mdash; above 2000 cc</option>
+              <option value="Class V &mdash; vintage and classic">Class V &mdash; vintage and classic</option>
+              <option value="Class EV &mdash; electric">Class EV &mdash; electric</option>
+            </select>
+            <p class="field-hint" id="hint-vehicleClass">Not sure? The organizers confirm your class at scrutineering.</p>
+            <p class="field-error" id="err-vehicleClass" role="alert"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Emergency & medical -->
+      <section class="form-section" aria-labelledby="sec-safety">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">05</span>
+          <div>
+            <h2 id="sec-safety">Emergency contact and medical notes</h2>
+            <p>Shared with the medical and safety team only. It is never printed on the start list.</p>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label class="field-label" for="f-emergencyName">Emergency contact name<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+            <input class="control" type="text" id="f-emergencyName" name="emergencyName" maxlength="70" required aria-required="true"
+              placeholder="Someone not travelling with you" aria-describedby="hint-emergencyName err-emergencyName">
+            <p class="field-hint" id="hint-emergencyName">We call this person only if something goes wrong.</p>
+            <p class="field-error" id="err-emergencyName" role="alert"></p>
+          </div>
+          <div class="field">
+            <label class="field-label" for="f-emergencyPhone">Emergency contact phone<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+            <input class="control" type="tel" id="f-emergencyPhone" name="emergencyPhone" inputmode="tel" maxlength="16" required aria-required="true"
+              placeholder="98765 43212" aria-describedby="err-emergencyPhone">
+            <p class="field-error" id="err-emergencyPhone" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="field field--last">
+          <label class="field-label" for="f-medical">Medical conditions or accessibility needs <span class="muted-note">(optional)</span></label>
+          <textarea class="control" id="f-medical" name="medical" rows="4" maxlength="600"
+            placeholder="e.g. Asthma — carries an inhaler. Needs step-free access to the service park."
+            aria-describedby="hint-medical err-medical"></textarea>
+          <p class="field-hint" id="hint-medical">Anything the medics or marshals should know. Leave blank if there is nothing to declare.</p>
+          <p class="field-error" id="err-medical" role="alert"></p>
+        </div>
+      </section>
+
+      <!-- 6. Consent -->
+      <section class="form-section" aria-labelledby="sec-consent">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">06</span>
+          <div>
+            <h2 id="sec-consent">Agreements</h2>
+            <p>All three boxes must be ticked before an entry can be submitted.</p>
+          </div>
+        </div>
+
+        <details class="privacy" id="privacy-notice">
+          <summary>How the organizers use your details (privacy policy)</summary>
+          <div class="privacy-body">
+            <p><strong>What we collect.</strong> Driver and co-driver names, ages, phone numbers and email addresses,
+              vehicle make, model, registration and year, plus your emergency contact and any medical notes you choose to give.</p>
+            <p><strong>Who sees it.</strong> The rally organizing committee, timing officials and the on-event medical team.
+              Medical notes reach the medics only; they are not shared with sponsors or other competitors.</p>
+            <p><strong>Why we need it.</strong> To confirm your entry, publish the start list, contact you about changes,
+              run scrutineering, and keep a safety record for the duration of the event.</p>
+            <p><strong>How long we keep it.</strong> Entry records are kept for twelve months after the rally, then deleted or
+              anonymised. We never sell your data. Write to
+              <a href="mailto:entries@mysurupalacerally.in">entries@mysurupalacerally.in</a> to see, correct or remove your record.</p>
+          </div>
+        </details>
+
+        <div class="field field--check">
+          <label class="check" for="f-agreeRules">
+            <input type="checkbox" id="f-agreeRules" name="agreeRules" value="yes" aria-required="true" aria-describedby="err-agreeRules">
+            <span>I have read and accept the event rules and regulations, and I will follow the marshals&rsquo; instructions on stage.</span>
+          </label>
+          <p class="field-error" id="err-agreeRules" role="alert"></p>
+        </div>
+
+        <div class="field field--check">
+          <label class="check" for="f-agreeSafety">
+            <input type="checkbox" id="f-agreeSafety" name="agreeSafety" value="yes" aria-required="true" aria-describedby="err-agreeSafety">
+            <span>I confirm the car and crew meet the safety requirements &mdash; helmets for both crew, seat belts, fire extinguisher, first-aid kit and towing points &mdash; and we will attend scrutineering.</span>
+          </label>
+          <p class="field-error" id="err-agreeSafety" role="alert"></p>
+        </div>
+
+        <div class="field field--check">
+          <label class="check" for="f-agreePrivacy">
+            <input type="checkbox" id="f-agreePrivacy" name="agreePrivacy" value="yes" aria-required="true" aria-describedby="err-agreePrivacy">
+            <span>I agree to the privacy policy above and to the organizers using these details to process this entry.</span>
+          </label>
+          <p class="field-error" id="err-agreePrivacy" role="alert"></p>
+        </div>
+
+        <div class="notice notice--spaced">
+          <h3>Before you submit</h3>
+          <p>Registration is subject to organizer confirmation. Sending this form places an entry; it does not guarantee a
+            start. Entries are confirmed in class order once documents are verified.</p>
+          <p>Bring a valid driving licence for both crew, plus the vehicle&rsquo;s RC, insurance and pollution-under-control
+            certificate to scrutineering on Saturday, 16 January 2027.</p>
+        </div>
+
+        <div class="submit-row">
+          <button type="submit" class="btn btn--primary btn--submit" id="submit-btn">
+            Submit Registration
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h13M13 6l6 6-6 6"/>
+            </svg>
+          </button>
+          <p class="submit-note">Entries close 10 January 2027. Need help? Call rally control on
+            <a href="tel:+918212400000">0821 240 0000</a>.</p>
+        </div>
+      </section>
+    </form>
+
+    <aside class="side" aria-labelledby="side-title">
+      <div class="side-card">
+        <p class="side-label">Entry summary</p>
+        <h2 id="side-title">Mysuru Palace Rally 2027</h2>
+        <ul class="side-list">
+          <li><span class="k">Date</span><span class="v">Sun, 17 Jan 2027</span></li>
+          <li><span class="k">Reporting</span><span class="v">6:30 AM<small>First car away 8:00 AM</small></span></li>
+          <li><span class="k">Venue</span><span class="v">Mysore Palace Grounds<small>Mysuru, Karnataka</small></span></li>
+          <li><span class="k">Scrutineering</span><span class="v">Sat, 16 Jan 2027</span></li>
+          <li><span class="k">Entry fee</span><span class="v">&#8377;4,500<small>Per crew, payable after confirmation</small></span></li>
+          <li><span class="k">Closes</span><span class="v">10 Jan 2027<small>6:00 PM IST</small></span></li>
+        </ul>
+        <p class="side-note">
+          One form per car and crew. Entry is subject to organizer confirmation, and both crew must hold a valid
+          driving licence. Questions? <a href="mailto:entries@mysurupalacerally.in">entries@mysurupalacerally.in</a>
+        </p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Mysuru Palace Rally 2027 &middot; Palace Grounds, Mysuru 570 001 &middot; Organised by the Mysuru Motorsport Club.</p>
+    <p>Demo entry form &mdash; nothing is sent or stored on a server.</p>
+  </div>
+</footer>
+
+<script src="assets/js/page-rally.js"></script>
+</body>
+</html>
